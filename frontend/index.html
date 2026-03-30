@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Autenticador Digital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Autenticador Digital</h1>
+    <p class="lead">Envie um arquivo <code>.txt</code> para gerar o SHA-1 da raiz de cada linha (AVL + lista + pilha).</p>
+
+    <section class="panel">
+      <label class="file-label">
+        <span>Arquivo texto</span>
+        <input type="file" id="file" accept=".txt,text/plain" />
+      </label>
+      <button type="button" id="btn" disabled>Autenticar</button>
+    </section>
+
+    <p id="err" class="err" hidden></p>
+
+    <section class="out">
+      <h2>Hashes (uma por linha)</h2>
+      <ol id="list"></ol>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
